@@ -73,6 +73,31 @@ const questions = [
         text: "Which is the largest country in the world by land area?",
         options: ["United States", "China", "Russia", "Canada"],
         answer: "Russia"
+    },
+    {
+        text: "Which gas do plants absorb from the atmosphere?",
+        options: ["Oxygen", "Nitrogen", "Carbon dioxide", "Hydrogen"],
+        answer: "Carbon dioxide"
+    },
+    {
+        text: "How many continents are there?",
+        options: ["5", "6", "7", "8"],
+        answer: "7"
+    },
+    {
+        text: "What is the boiling point of water at sea level?",
+        options: ["50°C", "75°C", "100°C", "125°C"],
+        answer: "100°C"
+    },
+    {
+        text: "Who wrote Romeo and Juliet?",
+        options: ["Charles Dickens", "William Shakespeare", "Jane Austen", "Mark Twain"],
+        answer: "William Shakespeare"
+    },
+    {
+        text: "Which instrument has keys, pedals, and strings?",
+        options: ["Violin", "Flute", "Piano", "Trumpet"],
+        answer: "Piano"
     }
 ];
 
