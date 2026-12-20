@@ -9,6 +9,7 @@
     <script src="scripts.js" defer></script>
 </head>
 <body>
+    <h1 class="welcome-title">Welcome To Timothy's Quiz App</h1>
     <main class="quiz-app">
         <header class="app-header">
             <div>
@@ -20,7 +21,7 @@
 
         <section id="name-entry" class="name-entry" aria-labelledby="name-title">
             <h2 id="name-title">Ready to test your knowledge?</h2>
-            <p>Enter your name and start the 15-question quiz.</p>
+            <p>Enter your name and start the 20-question quiz.</p>
             <label for="username">Your name</label>
             <div class="name-controls">
                 <input type="text" id="username" placeholder="Please enter your name" autocomplete="name">
@@ -52,7 +53,7 @@
 
             <p id="question-counter" class="question-counter">
                 Question <strong id="current-question">1</strong> of
-                <strong id="total-question">15</strong>
+                <strong id="total-question">20</strong>
             </p>
 
             <article class="question-card">
@@ -74,7 +75,7 @@
             <div class="result-score">
                 <span>Your score</span>
                 <strong id="final-score">0</strong>
-                <span id="score-total">out of 15</span>
+                <span id="score-total">out of 20</span>
             </div>
             <button id="restart-btn" type="button">Try Again</button>
         </section>
